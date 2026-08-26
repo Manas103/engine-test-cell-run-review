@@ -1,0 +1,5 @@
+=== oracle analyze-batch subprocess output ===
+analyzed 80 run(s), wrote results to C:\Users\Manas\AppData\Local\Temp\junit2387663817356800380\results.json
+
+=== ReferenceOracleDiffTest: 80 runs ===
+runs compared: 80, mismatches: 0

@@ -1,0 +1,146 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------< com.manas:engine-test-cell-run-review >----------------
+[INFO] Building engine-test-cell-run-review 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ engine-test-cell-run-review ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ engine-test-cell-run-review ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ engine-test-cell-run-review ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ engine-test-cell-run-review ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ engine-test-cell-run-review ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.manas.enginetestcell.generator.SyntheticRunGeneratorTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.143 s -- in com.manas.enginetestcell.generator.SyntheticRunGeneratorTest
+[INFO] Running com.manas.enginetestcell.ingest.ReplayDeterminismTest
+=== ReplayDeterminismTest ===
+total samples: 250000
+noisy stream size (after 5% duplication + shuffle): 262500
+duplicates injected: 12500
+clean-ingest distinct samples: 250000
+noisy-replay distinct samples: 250000
+clean final-state digest (SHA-256): 5f8cf77fc4e0c50b95d15d0ec0d65f970ca57c1b118251bbb1e114d9ca495d05
+noisy final-state digest (SHA-256): 5f8cf77fc4e0c50b95d15d0ec0d65f970ca57c1b118251bbb1e114d9ca495d05
+identical final state after noisy replay: true
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.439 s -- in com.manas.enginetestcell.ingest.ReplayDeterminismTest
+[INFO] Running com.manas.enginetestcell.ingest.RunIngestionIntegrationTest
+00:26:56.972 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.manas.enginetestcell.ingest.RunIngestionIntegrationTest]: RunIngestionIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+00:26:57.044 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.manas.enginetestcell.EngineTestCellApplication for test class com.manas.enginetestcell.ingest.RunIngestionIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-08-26T00:26:57.302-04:00  INFO 65172 --- [           main] c.m.e.i.RunIngestionIntegrationTest      : Starting RunIngestionIntegrationTest using Java 21.0.11 with PID 65172 (started by Manas in C:\Users\Manas\Downloads\Total Job Application process flow\projects\engine-test-cell-run-review)
+2026-08-26T00:26:57.303-04:00  INFO 65172 --- [           main] c.m.e.i.RunIngestionIntegrationTest      : No active profile set, falling back to 1 default profile: "default"
+2026-08-26T00:26:57.544-04:00  INFO 65172 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-26T00:26:57.580-04:00  INFO 65172 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 30 ms. Found 1 JPA repository interface.
+2026-08-26T00:26:57.853-04:00  INFO 65172 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-08-26T00:26:57.903-04:00  INFO 65172 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-08-26T00:26:57.925-04:00  INFO 65172 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-08-26T00:26:58.107-04:00  INFO 65172 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-08-26T00:26:58.123-04:00  INFO 65172 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-08-26T00:26:58.232-04:00  INFO 65172 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:engine_test_cell user=SA
+2026-08-26T00:26:58.234-04:00  INFO 65172 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-08-26T00:26:58.254-04:00  WARN 65172 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-08-26T00:26:58.815-04:00  INFO 65172 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-08-26T00:26:58.835-04:00  INFO 65172 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-26T00:26:59.135-04:00  INFO 65172 --- [           main] c.m.e.i.RunIngestionIntegrationTest      : Started RunIngestionIntegrationTest in 2.007 seconds (process running for 3.183)
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (C:\Users\Manas\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.19\byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-08-26T00:26:59.577-04:00  WARN 65172 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 23505, SQLState: 23505
+2026-08-26T00:26:59.577-04:00 ERROR 65172 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : Unique index or primary key violation: "PUBLIC.UQ_CHANNEL_SAMPLE_RUN_CHANNEL_SEQ_INDEX_F ON PUBLIC.CHANNEL_SAMPLE(RUN_ID NULLS FIRST, CHANNEL_ID NULLS FIRST, SEQUENCE_NO NULLS FIRST) VALUES ( /* key:5 */ 'ITEST-RUN-2', CAST('OIL_PRESSURE_PSI' AS ENUM('EGT_C', 'FUEL_FLOW_PPH', 'N1_PCT', 'N2_PCT', 'OIL_PRESSURE_PSI', 'OIL_TEMP_C', 'THRUST_LBF', 'VIBRATION_IPS')), 5)"; SQL statement:
+insert into channel_sample (channel_id,run_id,sequence_no,recorded_at,channel_value,id) values (?,?,?,?,?,default) [23505-224]
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.718 s -- in com.manas.enginetestcell.ingest.RunIngestionIntegrationTest
+[INFO] Running com.manas.enginetestcell.oracle.ReferenceOracleDiffTest
+=== oracle analyze-batch subprocess output ===
+analyzed 80 run(s), wrote results to C:\Users\Manas\AppData\Local\Temp\junit2851110089005850793\results.json
+
+=== ReferenceOracleDiffTest: 80 runs ===
+runs compared: 80, mismatches: 0
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.220 s -- in com.manas.enginetestcell.oracle.ReferenceOracleDiffTest
+[INFO] Running com.manas.enginetestcell.report.RunReviewReportWriterTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 s -- in com.manas.enginetestcell.report.RunReviewReportWriterTest
+[INFO] Running com.manas.enginetestcell.rules.RunReviewEngineCleanRunTest
+=== RunReviewEngineCleanRunTest: 40 clean runs ===
+false flags across 40 clean runs: 0
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.manas.enginetestcell.rules.RunReviewEngineCleanRunTest
+[INFO] Running com.manas.enginetestcell.rules.RunReviewEngineSeededFaultTest
+=== RunReviewEngineSeededFaultTest: 40 seeded scenarios ===
+SEEDED-0000 EGT_OVER_REDLINE EGT_C -> CAUGHT exact match
+SEEDED-0001 EGT_OVER_REDLINE EGT_C -> CAUGHT exact match
+SEEDED-0002 EGT_OVER_REDLINE EGT_C -> CAUGHT exact match
+SEEDED-0003 EGT_OVER_REDLINE EGT_C -> CAUGHT exact match
+SEEDED-0004 EGT_OVER_REDLINE EGT_C -> CAUGHT exact match
+SEEDED-0005 OIL_PRESSURE_UNDER_MINIMUM OIL_PRESSURE_PSI -> CAUGHT exact match
+SEEDED-0006 OIL_PRESSURE_UNDER_MINIMUM OIL_PRESSURE_PSI -> CAUGHT exact match
+SEEDED-0007 OIL_PRESSURE_UNDER_MINIMUM OIL_PRESSURE_PSI -> CAUGHT exact match
+SEEDED-0008 OIL_PRESSURE_UNDER_MINIMUM OIL_PRESSURE_PSI -> CAUGHT exact match
+SEEDED-0009 OIL_PRESSURE_UNDER_MINIMUM OIL_PRESSURE_PSI -> CAUGHT exact match
+SEEDED-0010 VIBRATION_OVER_LIMIT VIBRATION_IPS -> CAUGHT exact match
+SEEDED-0011 VIBRATION_OVER_LIMIT VIBRATION_IPS -> CAUGHT exact match
+SEEDED-0012 VIBRATION_OVER_LIMIT VIBRATION_IPS -> CAUGHT exact match
+SEEDED-0013 VIBRATION_OVER_LIMIT VIBRATION_IPS -> CAUGHT exact match
+SEEDED-0014 VIBRATION_OVER_LIMIT VIBRATION_IPS -> CAUGHT exact match
+SEEDED-0015 OVERSPEED N1_PCT -> CAUGHT exact match
+SEEDED-0016 OVERSPEED N1_PCT -> CAUGHT exact match
+SEEDED-0017 OVERSPEED N1_PCT -> CAUGHT exact match
+SEEDED-0018 OVERSPEED N1_PCT -> CAUGHT exact match
+SEEDED-0019 OVERSPEED N1_PCT -> CAUGHT exact match
+SEEDED-0020 STUCK_SENSOR_FLATLINE OIL_TEMP_C -> CAUGHT exact match
+SEEDED-0021 STUCK_SENSOR_FLATLINE OIL_TEMP_C -> CAUGHT exact match
+SEEDED-0022 STUCK_SENSOR_FLATLINE OIL_TEMP_C -> CAUGHT exact match
+SEEDED-0023 STUCK_SENSOR_FLATLINE OIL_TEMP_C -> CAUGHT exact match
+SEEDED-0024 STUCK_SENSOR_FLATLINE OIL_TEMP_C -> CAUGHT exact match
+SEEDED-0025 DROPOUT_GAP FUEL_FLOW_PPH -> CAUGHT exact match
+SEEDED-0026 DROPOUT_GAP FUEL_FLOW_PPH -> CAUGHT exact match
+SEEDED-0027 DROPOUT_GAP FUEL_FLOW_PPH -> CAUGHT exact match
+SEEDED-0028 DROPOUT_GAP FUEL_FLOW_PPH -> CAUGHT exact match
+SEEDED-0029 DROPOUT_GAP FUEL_FLOW_PPH -> CAUGHT exact match
+SEEDED-0030 OUT_OF_RANGE_VALUE N2_PCT -> CAUGHT exact match
+SEEDED-0031 OUT_OF_RANGE_VALUE N2_PCT -> CAUGHT exact match
+SEEDED-0032 OUT_OF_RANGE_VALUE N2_PCT -> CAUGHT exact match
+SEEDED-0033 OUT_OF_RANGE_VALUE N2_PCT -> CAUGHT exact match
+SEEDED-0034 OUT_OF_RANGE_VALUE N2_PCT -> CAUGHT exact match
+SEEDED-0035 RATE_OF_CHANGE_SPIKE THRUST_LBF -> CAUGHT exact match
+SEEDED-0036 RATE_OF_CHANGE_SPIKE THRUST_LBF -> CAUGHT exact match
+SEEDED-0037 RATE_OF_CHANGE_SPIKE THRUST_LBF -> CAUGHT exact match
+SEEDED-0038 RATE_OF_CHANGE_SPIKE THRUST_LBF -> CAUGHT exact match
+SEEDED-0039 RATE_OF_CHANGE_SPIKE THRUST_LBF -> CAUGHT exact match
+seeded faults caught with exact triggering samples: 40 / 40
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.manas.enginetestcell.rules.RunReviewEngineSeededFaultTest
+[INFO] Running com.manas.enginetestcell.segmentation.RunSegmenterTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.manas.enginetestcell.segmentation.RunSegmenterTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.053 s
+[INFO] Finished at: 2026-08-26T00:27:00-04:00
+[INFO] ------------------------------------------------------------------------

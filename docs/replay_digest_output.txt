@@ -1,0 +1,9 @@
+=== ReplayDeterminismTest ===
+total samples: 250000
+noisy stream size (after 5% duplication + shuffle): 262500
+duplicates injected: 12500
+clean-ingest distinct samples: 250000
+noisy-replay distinct samples: 250000
+clean final-state digest (SHA-256): 5f8cf77fc4e0c50b95d15d0ec0d65f970ca57c1b118251bbb1e114d9ca495d05
+noisy final-state digest (SHA-256): 5f8cf77fc4e0c50b95d15d0ec0d65f970ca57c1b118251bbb1e114d9ca495d05
+identical final state after noisy replay: true

@@ -1,0 +1,22 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\Manas\Downloads\Total Job Application process flow\projects\engine-test-cell-run-review\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Manas\Downloads\Total Job Application process flow
+configfile: pytest.ini
+collecting ... collected 13 items
+
+sim\tests\test_generate_run.py::test_generate_run_has_all_channels_and_sample_counts PASSED [  7%]
+sim\tests\test_generate_run.py::test_generate_run_is_deterministic_for_a_given_seed PASSED [ 15%]
+sim\tests\test_generate_run.py::test_different_seeds_produce_different_runs PASSED [ 23%]
+sim\tests\test_generate_run.py::test_n1_profile_has_idle_ramp_cruise_shape PASSED [ 30%]
+sim\tests\test_generate_run.py::test_all_channel_values_stay_within_physically_plausible_bounds PASSED [ 38%]
+oracle\tests\test_reference_oracle.py::test_clean_generated_run_produces_no_findings PASSED [ 46%]
+oracle\tests\test_reference_oracle.py::test_egt_over_redline_detected_with_exact_triggering_sequences PASSED [ 53%]
+oracle\tests\test_reference_oracle.py::test_oil_pressure_under_minimum_detected PASSED [ 61%]
+oracle\tests\test_reference_oracle.py::test_out_of_range_value_detected_on_a_channel_with_no_redline PASSED [ 69%]
+oracle\tests\test_reference_oracle.py::test_stuck_sensor_flatline_detected PASSED [ 76%]
+oracle\tests\test_reference_oracle.py::test_dropout_gap_detected_from_a_timestamp_jump PASSED [ 84%]
+oracle\tests\test_reference_oracle.py::test_rate_of_change_spike_detected PASSED [ 92%]
+oracle\tests\test_reference_oracle.py::test_limits_table_covers_every_channel_used_by_the_generator PASSED [100%]
+
+============================= 13 passed in 0.05s ==============================

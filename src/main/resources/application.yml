@@ -1,0 +1,24 @@
+# Production wiring: a real PostgreSQL instance.
+# Tests never load this file; they use src/test/resources/application.yml,
+# which points at an in-memory H2 database in PostgreSQL-compatibility mode
+# instead, because no standalone PostgreSQL instance is available in this
+# build environment. See the README's honest framing section.
+spring:
+  application:
+    name: engine-test-cell-run-review
+  datasource:
+    url: jdbc:postgresql://localhost:5432/engine_test_cell
+    username: testcell_app
+    password: ${TESTCELL_DB_PASSWORD:}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    open-in-view: false
+
+logging:
+  level:
+    com.manas.enginetestcell: INFO

@@ -1,0 +1,61 @@
+{
+  "runId" : "SEEDED-0000",
+  "segments" : [ {
+    "type" : "STEADY_STATE",
+    "startSequence" : 0,
+    "endSequence" : 29,
+    "startTime" : "2026-06-01T00:00:00Z",
+    "endTime" : "2026-06-01T00:00:29Z",
+    "meanPrimaryValue" : 19.995006976211766
+  }, {
+    "type" : "TRANSIENT",
+    "startSequence" : 30,
+    "endSequence" : 44,
+    "startTime" : "2026-06-01T00:00:30Z",
+    "endTime" : "2026-06-01T00:00:44Z",
+    "meanPrimaryValue" : 43.971228977079704
+  }, {
+    "type" : "STEADY_STATE",
+    "startSequence" : 45,
+    "endSequence" : 104,
+    "startTime" : "2026-06-01T00:00:45Z",
+    "endTime" : "2026-06-01T00:01:44Z",
+    "meanPrimaryValue" : 64.9997288556362
+  }, {
+    "type" : "TRANSIENT",
+    "startSequence" : 105,
+    "endSequence" : 119,
+    "startTime" : "2026-06-01T00:01:45Z",
+    "endTime" : "2026-06-01T00:01:59Z",
+    "meanPrimaryValue" : 75.61767370576362
+  }, {
+    "type" : "STEADY_STATE",
+    "startSequence" : 120,
+    "endSequence" : 179,
+    "startTime" : "2026-06-01T00:02:00Z",
+    "endTime" : "2026-06-01T00:02:59Z",
+    "meanPrimaryValue" : 85.0082859405807
+  }, {
+    "type" : "TRANSIENT",
+    "startSequence" : 180,
+    "endSequence" : 194,
+    "startTime" : "2026-06-01T00:03:00Z",
+    "endTime" : "2026-06-01T00:03:14Z",
+    "meanPrimaryValue" : 50.308801257586055
+  }, {
+    "type" : "STEADY_STATE",
+    "startSequence" : 195,
+    "endSequence" : 239,
+    "startTime" : "2026-06-01T00:03:15Z",
+    "endTime" : "2026-06-01T00:03:59Z",
+    "meanPrimaryValue" : 20.043988849833475
+  } ],
+  "findings" : [ {
+    "ruleType" : "EGT_OVER_REDLINE",
+    "runId" : "SEEDED-0000",
+    "channelId" : "EGT_C",
+    "triggeringSequences" : [ 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123 ],
+    "description" : "13 consecutive samples above the redline of 950.0"
+  } ],
+  "summary" : "1 finding(s) flagged across 7 segment(s)."
+}

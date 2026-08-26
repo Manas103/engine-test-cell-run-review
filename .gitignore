@@ -1,0 +1,29 @@
+# Maven build output. Regenerate with: mvn clean package
+target/
+build/
+*.class
+
+# Python
+__pycache__/
+venv/
+.pytest_cache/
+*.pyc
+
+# Generated scenario / replay data (regenerate with sim/generate_run.py; see README)
+data/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
